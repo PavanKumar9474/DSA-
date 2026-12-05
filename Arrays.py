@@ -263,3 +263,9 @@ def isSubsequence(s, t):
         if j < len(s) and s[j] == t[i]:
             j += 1
     return j == len(s)
+
+
+# isPalindrome
+def isPalindrome(x):
+    y = str(x)[::-1]
+    return str(x) == y

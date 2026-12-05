@@ -9,7 +9,6 @@ def plusOne(digits):
 print("1. Plus One:", plusOne([1, 2, 3]))
 # Output: [1, 2, 4]
 
-
 # 2. Find the Index of the First Occurrence in a String - LeetCode 28
 def strStr(haystack, needle):
     for i in range(len(haystack) - len(needle) + 1):
